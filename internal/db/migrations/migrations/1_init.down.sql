@@ -1,0 +1,9 @@
+DROP TABLE IF EXISTS `event`;
+DROP TABLE IF EXISTS `event_log`;
+DROP TABLE IF EXISTS `event`;
+DROP TABLE IF EXISTS `game_configuration`;
+DROP TABLE IF EXISTS `organization`;
+DROP TABLE IF EXISTS `user`;
+DROP TABLE IF EXISTS `ticket`;
+DROP TABLE IF EXISTS `ticket_confirmation`;
+DROP TABLE IF EXISTS `event_resolve_queue`;
